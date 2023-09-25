@@ -498,27 +498,27 @@ toc - tic
 
 
 tic <- proc.time()[3]
-plsr2=DimRed(X=Data2$datatrain[, -11] %>% as.matrix() %*% simPls2$loadings[, 1] , 
+plsr2=DimRed(X=simPls2$scores[, 1]  %>% as.matrix(), 
              y=Data2$datatrain[, 11]  %>% as.matrix(), 
-             XX=Data2$datatest[,-11] %>% as.matrix() %*% simPls2$loadings[, 1], 
+             XX=Data2$datatest[,-11] %>% as.matrix() %*% simPls2$projection[, 1], 
              yytrue=Data2$yytrue %>% as.matrix())
 toc <- proc.time()[3]
 toc - tic
 
 
 tic <- proc.time()[3]
-plsr4=DimRed(X=Data4$datatrain[, -11] %>% as.matrix() %*% simPls4$loadings[, 1] , 
+plsr4=DimRed(X=simPls4$scores[, 1]  %>% as.matrix() , 
              y=Data4$datatrain[, 11]  %>% as.matrix(), 
-             XX=Data4$datatest[,-11] %>% as.matrix() %*% simPls4$loadings[, 1], 
+             XX=Data4$datatest[,-11] %>% as.matrix() %*% simPls4$projection[, 1], 
              yytrue=Data4$yytrue %>% as.matrix())
 toc <- proc.time()[3]
 toc - tic
 
 
 tic <- proc.time()[3]
-plsr6=DimRed(X=Data6$datatrain[, -11] %>% as.matrix() %*% simPls6$loadings[, 1] , 
+plsr6=DimRed(X=simPls6$scores[, 1]  %>% as.matrix(), 
              y=Data6$datatrain[, 11]  %>% as.matrix(), 
-             XX=Data6$datatest[,-11] %>% as.matrix() %*% simPls6$loadings[, 1], 
+             XX=Data6$datatest[,-11] %>% as.matrix() %*% simPls6$projection[, 1], 
              yytrue=Data6$yytrue %>% as.matrix())
 toc <- proc.time()[3]
 toc - tic
@@ -725,9 +725,9 @@ PCA2B6 = pb66 %*% solve(t(pb66) %*% pb66) %*% t(pb66) - B %*% solve(t(B) %*% B) 
 
 
 
-pl2=simPls2$loadings[, 1]
-pl4=simPls4$loadings[, 1]
-pl6=simPls6$loadings[, 1]
+pl2=simPls2$projection[, 1]
+pl4=simPls4$projection[, 1]
+pl6=simPls6$projection[, 1]
 
 PLB2 = pl2 %*% solve(t(pl2) %*% pl2) %*% t(pl2) - B %*% solve(t(B) %*% B) %*% t(B)
 PLB4 = pl4 %*% solve(t(pl4) %*% pl4) %*% t(pl4) - B %*% solve(t(B) %*% B) %*% t(B)

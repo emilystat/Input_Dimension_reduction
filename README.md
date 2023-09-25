@@ -4,7 +4,7 @@ Dimension Reduction using PCA, PLS, AS, gKDR, gKDR-i, and gKDR-v
 
 Description
 
-In this paper, the focus is to employ the methods (PCA, PLS, AS, gKDR, gKDR-i, and gKDR-v) to find a new set of inputs to fit Gaussian process regression. We employed two phases to the analysis: the dimension reduction stage of each method and the Gaussian Process Regression(GPR) fit based on the reduced inputs.
+In this paper, the focus is to employ the methods (PCA, PLS, AS, gKDR, gKDR-i, and gKDR-v) to find a new set of inputs to fit a predictive model, Gaussian process regression. We employed two phases to the analysis: the dimension reduction stage of each method and the Gaussian Process Regression(GPR) fit based on the reduced inputs.
 
 
 First Stage

@@ -1,2 +1,2 @@
 # Book-Chapter-Codes
-Dimension Reduction (PCA, PLS, AS, gKDR, gKDR-i, and gKDR-v)
+Dimension Reduction using PCA, PLS, AS, gKDR, gKDR-i, and gKDR-v
